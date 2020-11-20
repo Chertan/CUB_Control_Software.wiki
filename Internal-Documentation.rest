@@ -1,10 +1,10 @@
-	• Summary comments are to be implemented using python docustrings
-	• General Comments are to be made inline where the purpose of a statement is not self evident
-	• All constants are to be labelled with explaining comments
-	• All class attributes are to be labelled explaining their use
-	• Loops and if branches are to be labelled with explanation of the testing statement
-		○ If-else branches labelled first line inside the branch
-		○ Loops labelled above the loop statement
+• Summary comments are to be implemented using python docustrings
+• General Comments are to be made inline where the purpose of a statement is not self evident
+• All constants are to be labelled with explaining comments
+• All class attributes are to be labelled explaining their use
+• Loops and if branches are to be labelled with explanation of the testing statement
+	○ If-else branches labelled first line inside the branch
+	○ Loops labelled above the loop statement
 
 Classes:
 	• Docstring at start of class
