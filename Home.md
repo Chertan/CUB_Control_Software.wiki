@@ -1,6 +1,6 @@
 Welcome to the Curtin University Brailler Control Software documentation.
 
-# Table Of Contents
+## Table Of Contents
 ### Documentation Format
 * [External Documentation](https://github.com/Chertan/CUB_Control_Software/wiki/External-Documentation)
 * [Internal Documentation](https://github.com/Chertan/CUB_Control_Software/wiki/Internal-Documentation)
