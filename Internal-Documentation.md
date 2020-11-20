@@ -6,7 +6,7 @@
 		○ If-else branches labelled first line inside the branch
 		○ Loops labelled above the loop statement
 
-Classes
+Classes:
 	• Docstring at start of class
 	• Containing purpose and use of the class
 	• Details of all:
@@ -14,7 +14,7 @@ Classes
 		○ Attributes
 		○ Public Functions
 
-Functions
+Functions:
 	• Docstring at start of function
 	• Contains summary description of the functions purpose
 	• Details of all:
