@@ -1,4 +1,4 @@
-* Module to perform the translation of a character or string into CUB Braille Format
+Module to perform the translation of a character or string into CUB Braille Format
 
 # Languages
 * The language/format of the input string can be one of the following
